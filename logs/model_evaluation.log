@@ -1,0 +1,5 @@
+2026-03-29 21:33:20,680 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2026-03-29 21:33:20,774 - model_evaluation - DEBUG - Model loaded from ./models/model.pkl
+2026-03-29 21:33:20,781 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
+2026-03-29 21:33:20,795 - model_evaluation - DEBUG - Model evaluation metrics calculated
+2026-03-29 21:33:22,478 - model_evaluation - ERROR - Failed to complete the model evaluation process: Empty git repo

@@ -1,0 +1,10 @@
+2026-03-29 21:24:54,503 - data_ingestion - ERROR - File not found: params.yaml
+2026-03-29 21:24:54,505 - data_ingestion - ERROR - Failed to complete the data ingestion process: [Errno 2] No such file or directory: 'params.yaml'
+2026-03-29 21:25:32,269 - data_ingestion - DEBUG - Parameters retrieved from params.yaml
+2026-03-29 21:25:32,776 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
+2026-03-29 21:25:32,776 - data_ingestion - DEBUG - Data preprocessing completed
+2026-03-29 21:25:32,799 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
+2026-03-29 21:26:14,742 - data_ingestion - DEBUG - Parameters retrieved from params.yaml
+2026-03-29 21:26:14,905 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
+2026-03-29 21:26:14,908 - data_ingestion - DEBUG - Data preprocessing completed
+2026-03-29 21:26:14,919 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
