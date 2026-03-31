@@ -8,3 +8,11 @@
 2026-03-29 21:26:14,905 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
 2026-03-29 21:26:14,908 - data_ingestion - DEBUG - Data preprocessing completed
 2026-03-29 21:26:14,919 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
+2026-03-31 23:00:55,164 - data_ingestion - DEBUG - Parameters retrieved from params.yaml
+2026-03-31 23:00:56,695 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
+2026-03-31 23:00:56,700 - data_ingestion - DEBUG - Data preprocessing completed
+2026-03-31 23:00:56,723 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
+2026-03-31 23:03:33,027 - data_ingestion - DEBUG - Parameters retrieved from params.yaml
+2026-03-31 23:03:33,195 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
+2026-03-31 23:03:33,196 - data_ingestion - DEBUG - Data preprocessing completed
+2026-03-31 23:03:33,210 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
