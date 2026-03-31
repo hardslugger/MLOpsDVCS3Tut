@@ -22,3 +22,9 @@
 2026-03-31 23:32:38,137 - model_building - DEBUG - Model training started with 3907 samples
 2026-03-31 23:32:38,203 - model_building - DEBUG - Model training completed
 2026-03-31 23:32:38,205 - model_building - DEBUG - Model saved to models/model.pkl
+2026-03-31 23:36:35,643 - model_building - DEBUG - Parameters retrieved from params.yaml
+2026-03-31 23:36:35,655 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv with shape (3654, 36)
+2026-03-31 23:36:35,656 - model_building - DEBUG - Initializing RandomForest model with parameters: {'n_estimators': 22, 'random_state': 2}
+2026-03-31 23:36:35,656 - model_building - DEBUG - Model training started with 3654 samples
+2026-03-31 23:36:35,722 - model_building - DEBUG - Model training completed
+2026-03-31 23:36:35,724 - model_building - DEBUG - Model saved to models/model.pkl

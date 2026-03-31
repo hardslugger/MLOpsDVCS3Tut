@@ -138,3 +138,13 @@
 2026-03-31 23:32:12,158 - data_preprocessing - DEBUG - Duplicates removed
 2026-03-31 23:32:34,483 - data_preprocessing - DEBUG - Text column transformed
 2026-03-31 23:32:34,494 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
+2026-03-31 23:35:09,428 - data_preprocessing - DEBUG - Data loaded properly
+2026-03-31 23:35:09,429 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-03-31 23:35:09,430 - data_preprocessing - DEBUG - Target column encoded
+2026-03-31 23:35:09,431 - data_preprocessing - DEBUG - Duplicates removed
+2026-03-31 23:36:06,509 - data_preprocessing - DEBUG - Text column transformed
+2026-03-31 23:36:06,510 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-03-31 23:36:06,510 - data_preprocessing - DEBUG - Target column encoded
+2026-03-31 23:36:06,512 - data_preprocessing - DEBUG - Duplicates removed
+2026-03-31 23:36:32,043 - data_preprocessing - DEBUG - Text column transformed
+2026-03-31 23:36:32,052 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
