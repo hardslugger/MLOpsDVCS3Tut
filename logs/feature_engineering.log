@@ -19,3 +19,9 @@
 2026-03-31 23:09:45,582 - feature_engineering - DEBUG - tfidf applied and data transformed
 2026-03-31 23:09:45,641 - feature_engineering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
 2026-03-31 23:09:45,661 - feature_engineering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
+2026-03-31 23:32:36,224 - feature_engineering - DEBUG - Parameters retrieved from params.yaml
+2026-03-31 23:32:36,231 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-03-31 23:32:36,234 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-03-31 23:32:36,283 - feature_engineering - DEBUG - tfidf applied and data transformed
+2026-03-31 23:32:36,334 - feature_engineering - DEBUG - Data saved to ./data\processed\train_tfidf.csv
+2026-03-31 23:32:36,352 - feature_engineering - DEBUG - Data saved to ./data\processed\test_tfidf.csv
